@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore Garvit Maheshwari's professional certifications, training, hackathons and technical achievements.">
+
+    <title>Achievements | Garvit Maheshwari</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/achievements.css">
+
+    <script src="./js/script.js" defer></script>
+    <script src="./js/achievements.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                Garvit<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false"
+                    aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="primary-navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li>
+                    <a href="achievements.html"
+                       aria-current="page">Achievements</a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="achievements-page">
+
+        <!-- HERO SECTION -->
+        <section class="achievements-hero">
+
+            <div class="achievement-status">
+                <span></span>
+                Continuous Learning & Growth
+            </div>
+
+            <p class="eyebrow">MY PROFESSIONAL MILESTONES</p>
+
+            <h1>
+                Beyond the <span>Classroom.</span>
+            </h1>
+
+            <p class="achievements-lead">
+                A collection of professional certifications,
+                technical competitions, industry training,
+                and learning experiences that reflect my
+                passion for technology and continuous growth.
+            </p>
+
+        </section>
+
+        <!-- ACHIEVEMENT COUNTERS -->
+        <section class="achievement-stats"
+                 aria-label="Achievement statistics">
+
+            <article class="achievement-stat">
+                <strong id="total-count">11</strong>
+                <span>Total Achievements</span>
+            </article>
+
+            <article class="achievement-stat">
+                <strong>01</strong>
+                <span>Professional Certification</span>
+            </article>
+
+            <article class="achievement-stat">
+                <strong>02</strong>
+                <span>Job Simulations</span>
+            </article>
+
+            <article class="achievement-stat">
+                <strong>03</strong>
+                <span>Training & Workshops</span>
+            </article>
+
+            <article class="achievement-stat">
+                <strong>02</strong>
+                <span>Hackathons</span>
+            </article>
+
+            <article class="achievement-stat">
+                <strong>03</strong>
+                <span>Competitions</span>
+            </article>
+
+        </section>
+
+        <!-- CERTIFICATE GALLERY -->
+        <section class="certificate-section">
+
+            <p class="eyebrow">THE COLLECTION</p>
+
+            <h2>
+                Achievements & <span>Credentials.</span>
+            </h2>
+
+            <p class="gallery-description">
+                Explore my achievements by category or
+                click on any certificate to view it in detail.
+            </p>
+
+            <!-- SEARCH -->
+            <div class="certificate-search">
+                <input type="search"
+                       id="certificate-search"
+                       aria-label="Search achievements"
+                       placeholder="Search certificates, organizations...">
+            </div>
+
+            <!-- CATEGORY FILTERS -->
+            <div class="certificate-filters"
+                 role="group"
+                 aria-label="Filter achievements">
+
+                <button type="button"
+                        class="certificate-filter active"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All
+                </button>
+
+                <button type="button"
+                        class="certificate-filter"
+                        data-filter="certification"
+                        aria-pressed="false">
+                    Certifications
+                </button>
+
+                <button type="button"
+                        class="certificate-filter"
+                        data-filter="simulation"
+                        aria-pressed="false">
+                    Job Simulations
+                </button>
+
+                <button type="button"
+                        class="certificate-filter"
+                        data-filter="training"
+                        aria-pressed="false">
+                    Training & Workshops
+                </button>
+
+                <button type="button"
+                        class="certificate-filter"
+                        data-filter="hackathon"
+                        aria-pressed="false">
+                    Hackathons
+                </button>
+
+                <button type="button"
+                        class="certificate-filter"
+                        data-filter="competition"
+                        aria-pressed="false">
+                    Competitions
+                </button>
+
+            </div>
+
+            <p id="results-count" aria-live="polite">
+                Showing 11 achievements
+            </p>
+
+            <!-- JavaScript generates all certificate cards here -->
+            <div class="certificate-grid"
+                 id="certificate-grid"></div>
+
+            <div id="no-results" hidden>
+                <h3>No achievements found</h3>
+                <p>Try another search or category.</p>
+            </div>
+
+            <noscript>
+                Please enable JavaScript to view the
+                certificate gallery.
+            </noscript>
+
+        </section>
+
+        <!-- BOTTOM CTA -->
+        <section class="achievements-cta">
+
+            <p class="eyebrow">THE JOURNEY CONTINUES</p>
+
+            <h2>
+                Always learning. <span>Always evolving.</span>
+            </h2>
+
+            <p>
+                Every experience is another opportunity
+                to grow as a software developer.
+            </p>
+
+            <a href="projects.html" class="btn btn-primary">
+                Explore My Projects
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+                Let's Connect
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FULL-SCREEN CERTIFICATE VIEWER -->
+    <dialog id="certificate-modal"
+            class="certificate-modal"
+            aria-labelledby="modal-title">
+
+        <div class="modal-header">
+            <div>
+                <h2 id="modal-title"></h2>
+                <p id="modal-organization"></p>
+            </div>
+
+            <button type="button"
+                    id="close-modal"
+                    aria-label="Close certificate">
+                &times;
+            </button>
+        </div>
+
+        <img id="modal-image"
+             alt="Selected achievement certificate">
+
+        <p id="modal-description"></p>
+
+        <a id="open-original"
+           class="btn btn-outline"
+           target="_blank"
+           rel="noopener noreferrer">
+            Open Original Image
+        </a>
+
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>
+            &copy; 2026 Garvit Maheshwari.
+            All rights reserved.
+        </p>
+
+        <a href="https://github.com/Garvit0709"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/garvit-maheshwari-7059ba31b"
+           target="_blank"
+           rel="noopener noreferrer">
+            LinkedIn
+        </a>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,483 @@
+
+/* ==========================================
+   ACHIEVEMENTS PAGE
+========================================== */
+
+.achievements-page {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 80px 65px 110px;
+}
+
+/* HERO SECTION */
+
+.achievements-hero {
+    padding: 40px 0 70px;
+}
+
+.achievement-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 18px;
+    margin-bottom: 30px;
+    border: 1px solid #225c4c;
+    border-radius: 100px;
+    background: rgba(34, 197, 94, 0.08);
+    color: #86efac;
+    font-size: 13px;
+}
+
+.achievement-status span {
+    width: 9px;
+    height: 9px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #4ade80;
+}
+
+.achievements-hero h1 {
+    font-size: clamp(40px, 6vw, 78px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 20px 0 30px;
+}
+
+.achievements-hero h1 span,
+.certificate-section h2 span,
+.achievements-cta h2 span {
+    color: #60a5fa;
+}
+
+.achievements-lead {
+    max-width: 850px;
+    color: #94a3b8;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+/* STATISTICS */
+
+.achievement-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-bottom: 100px;
+}
+
+.achievement-stat {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    min-height: 145px;
+    padding: 28px;
+    background: #111b2e;
+    border: 1px solid #243047;
+    border-radius: 16px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.achievement-stat:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.achievement-stat strong {
+    font-size: 36px;
+    color: #60a5fa;
+    line-height: 1.2;
+}
+
+.achievement-stat span {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* GALLERY HEADING */
+
+.certificate-section h2 {
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 15px 0 20px;
+}
+
+.gallery-description {
+    color: #94a3b8;
+    max-width: 750px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* SEARCH BAR */
+
+.certificate-search {
+    margin-bottom: 25px;
+}
+
+.certificate-search input {
+    width: 100%;
+    max-width: 550px;
+    padding: 16px 20px;
+    background: #111b2e;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    font: inherit;
+    outline: none;
+}
+
+.certificate-search input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96,165,250,0.12);
+}
+
+/* FILTER BUTTONS */
+
+.certificate-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.certificate-filter {
+    padding: 11px 20px;
+    border: 1px solid #243047;
+    border-radius: 10px;
+    background: #111b2e;
+    color: #94a3b8;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.certificate-filter:hover,
+.certificate-filter.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: white;
+}
+
+#results-count {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* CERTIFICATE GRID */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.certificate-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: #111b2e;
+    border: 1px solid #243047;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: transform 0.3s,
+                border-color 0.3s,
+                box-shadow 0.3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-7px);
+    border-color: #60a5fa;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+/* CERTIFICATE IMAGE */
+
+.certificate-image-button {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    padding: 12px;
+    border: none;
+    background: #e8edf5;
+    cursor: zoom-in;
+    overflow: hidden;
+}
+
+.certificate-image-button img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.certificate-image-button:hover img {
+    transform: scale(1.035);
+}
+
+/* CARD CONTENT */
+
+.certificate-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+.certificate-category {
+    align-self: flex-start;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background: rgba(96,165,250,0.1);
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.certificate-content h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.certificate-organization {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.certificate-date {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.certificate-description {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.view-certificate {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: auto;
+    padding: 15px 0 0;
+    border: none;
+    border-top: 1px solid #243047;
+    background: transparent;
+    color: #60a5fa;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.view-certificate:hover {
+    color: #ffffff;
+}
+
+/* EMPTY SEARCH RESULTS */
+
+#no-results {
+    padding: 70px 20px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+#no-results[hidden] {
+    display: none;
+}
+
+/* FULL-SCREEN CERTIFICATE VIEWER */
+
+.certificate-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(1000px, 94vw);
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 30px;
+    background: #111b2e;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    border-radius: 20px;
+}
+
+.certificate-modal::backdrop {
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(8px);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+#modal-organization {
+    color: #94a3b8;
+    margin-top: 8px;
+}
+
+#close-modal {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #172640;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+#close-modal:hover {
+    background: #334155;
+}
+
+#modal-image {
+    display: block;
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #e8edf5;
+}
+
+#modal-description {
+    color: #94a3b8;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+/* BOTTOM CTA */
+
+.achievements-cta {
+    margin-top: 100px;
+    padding: 65px 35px;
+    text-align: center;
+    background: linear-gradient(135deg, #111b2e, #172b50);
+    border: 1px solid #243047;
+    border-radius: 22px;
+}
+
+.achievements-cta h2 {
+    font-size: clamp(26px, 4vw, 42px);
+    margin-bottom: 20px;
+}
+
+.achievements-cta > p:not(.eyebrow) {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+.achievements-cta .btn {
+    margin: 6px;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    .achievements-page {
+        padding: 60px 40px 90px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .achievement-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .achievements-page {
+        padding: 35px 22px 70px;
+    }
+
+    .achievements-hero {
+        padding: 30px 0 45px;
+    }
+
+    .achievements-lead {
+        font-size: 16px;
+    }
+
+    .certificate-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .achievement-stats {
+        gap: 12px;
+        margin-bottom: 60px;
+    }
+
+    .achievement-stat {
+        min-height: 125px;
+        padding: 18px;
+    }
+
+    .achievement-stat strong {
+        font-size: 28px;
+    }
+
+    .achievement-stat span {
+        font-size: 12px;
+    }
+
+    .certificate-filter {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .certificate-modal {
+        padding: 18px;
+    }
+
+    .modal-header h2 {
+        font-size: 18px;
+    }
+
+    .achievements-cta {
+        margin-top: 65px;
+        padding: 45px 22px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .certificate-card,
+    .certificate-image-button img,
+    .achievement-stat,
+    .certificate-filter {
+        transition: none;
+    }
+
+    .certificate-card:hover,
+    .achievement-stat:hover,
+    .certificate-image-button:hover img {
+        transform: none;
+    }
+}
